@@ -42,7 +42,7 @@
     "regenerator-runtime": "^0.13.5",
     "slick": "^1.12.2",
     "slick-carousel": "^1.8.1",
-    "spritesmith": "^3.4.0",
+    "spritesmith": "^3.5.1",
     "vinyl-buffer": "^1.0.1",
     "watchify": "^3.11.1",
     "yarn": "^1.22.4"
